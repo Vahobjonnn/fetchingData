@@ -24,6 +24,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           <Link href="/products">Products</Link>
           <Link href="/users">Users</Link>
           <Link href="/todos">Todos</Link>
+          <Link href="/fetchingData">Fetching Data</Link>
         </div>
         <Providers>{children}</Providers>
       </body>
